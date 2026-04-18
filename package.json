@@ -1,0 +1,8 @@
+{
+  "name": "wecom-plugin-openclaw",
+  "version": "1.0.0",
+  "description": "WeCom plugin for OpenClaw with multi-agent group chat support",
+  "main": "monitor.js",
+  "types": "types/index.d.ts",
+  "license": "MIT"
+}
